@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "RANK Demo",
+    "slug": "rank-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#10101a"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.rank.demo"
+    }
+  }
+}
