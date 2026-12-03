@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "RANK Demo",
-    "slug": "rank-demo",
+    "owner": "akay54",
+    "name": "RANK Social",
+    "slug": "rank-social-global",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
@@ -13,6 +14,11 @@
     },
     "android": {
       "package": "com.rank.demo"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5b19d527-d862-477e-90ee-ade63bffa701"
+      }
     }
   }
 }
